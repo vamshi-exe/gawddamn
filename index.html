@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Goddamn Agency — Software. Creative. Impact. We make brands unignorable." />
+<title>GODDAMN AGENCY — Software. Creative. Impact.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;700;900&family=Space+Grotesk:wght@300;400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============== LOADER ============== -->
+<div class="loader" id="loader">
+  <div class="loader-content">
+    <div class="loader-text" data-text="GODDAMN">GODDAMN</div>
+    <div class="loader-text" data-text="AGENCY">AGENCY</div>
+    <div class="loader-bar"><span></span></div>
+    <div class="loader-counter">0</div>
+  </div>
+</div>
+
+<!-- ============== CUSTOM CURSOR ============== -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ============== NOISE OVERLAY ============== -->
+<div class="noise"></div>
+
+<!-- ============== NAV ============== -->
+<header class="nav" id="nav">
+  <a href="#" class="nav-logo">
+    <span>GODD<i class="tri"></i>MN</span>
+    <span>AG<i class="dash"></i>NCY</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#work" data-hover>Work</a>
+    <a href="#services" data-hover>Services</a>
+    <a href="#about" data-hover>About</a>
+    <a href="#clients" data-hover>Clients</a>
+    <a href="#contact" data-hover>Contact</a>
+  </nav>
+  <a href="#contact" class="nav-cta" data-hover>
+    <span>Start a project</span>
+    <i>→</i>
+  </a>
+</header>
+
+<!-- ============== HERO ============== -->
+<section class="hero" id="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-tag" data-reveal>
+      <i class="dot"></i> Available for Q3 2026 · Delhi / Remote
+    </div>
+    <h1 class="hero-title">
+      <span class="line"><span class="word">We&nbsp;</span><span class="word">make</span></span>
+      <span class="line"><span class="word">brands</span></span>
+      <span class="line"><span class="word italic">un</span><span class="word gradient">ignorable.</span></span>
+    </h1>
+    <p class="hero-sub" data-reveal>
+      A studio at the intersection of <b>software</b>, <b>creative</b> and <b>impact</b>. We craft messages that speak to your public through passion, laughter, storytelling, and problem-solving.
+    </p>
+    <div class="hero-actions">
+      <a href="#work" class="btn-magnet" data-hover>
+        <span>See the work</span>
+        <i>→</i>
+      </a>
+      <a href="#contact" class="btn-ghost" data-hover>
+        <span>Let's talk</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"><i></i></div>
+  </div>
+
+  <!-- floating numbers -->
+  <div class="hero-stats">
+    <div class="stat"><b data-counter="40">0</b><small>+ Brands</small></div>
+    <div class="stat"><b data-counter="120">0</b><small>+ Campaigns</small></div>
+    <div class="stat"><b data-counter="9">0</b><small>Service Lines</small></div>
+  </div>
+</section>
+
+<!-- ============== MARQUEE TICKER ============== -->
+<section class="ticker">
+  <div class="ticker-track">
+    <div class="ticker-item">SOFTWARE <i class="ticker-star">✦</i></div>
+    <div class="ticker-item">CREATIVE <i class="ticker-star">✦</i></div>
+    <div class="ticker-item">IMPACT <i class="ticker-star">✦</i></div>
+    <div class="ticker-item">SOFTWARE <i class="ticker-star">✦</i></div>
+    <div class="ticker-item">CREATIVE <i class="ticker-star">✦</i></div>
+    <div class="ticker-item">IMPACT <i class="ticker-star">✦</i></div>
+    <div class="ticker-item">SOFTWARE <i class="ticker-star">✦</i></div>
+    <div class="ticker-item">CREATIVE <i class="ticker-star">✦</i></div>
+    <div class="ticker-item">IMPACT <i class="ticker-star">✦</i></div>
+  </div>
+</section>
+
+<!-- ============== ABOUT ============== -->
+<section class="about" id="about">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>[ 01 — Who we are ]</span>
+    <h2 class="big-text" data-split>
+      The traditional agency model — rewired for the digital age.
+    </h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-col" data-reveal>
+      <h3>What we do</h3>
+      <p>We help brands cut through the internet noise, stand out from competitors, and deliver the best quality user experience through branding, digital marketing, web design &amp; development, product photography, and ad films.</p>
+    </div>
+    <div class="about-col" data-reveal>
+      <h3>How we do it</h3>
+      <p>By using strategies unique to your brand needs — chosen and evolved with market trends in mind — we deliver effective results that culminate in highly successful outcomes for your business.</p>
+    </div>
+    <div class="about-col" data-reveal>
+      <h3>Why it works</h3>
+      <p>We craft your message to speak to your public through passion, laughter, storytelling, and problem-solving. We intend to be by your side, on your way up.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============== SERVICES ============== -->
+<section class="services" id="services">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>[ 02 — Capabilities ]</span>
+    <h2 class="big-text" data-split>Everything a modern brand needs. Under one goddamn roof.</h2>
+  </div>
+
+  <div class="pillars">
+    <article class="pillar" data-reveal>
+      <div class="pillar-num">01</div>
+      <h3>Software</h3>
+      <p>Web design &amp; development, e-commerce builds, landing pages, custom microsites, conversion-first interfaces.</p>
+      <ul>
+        <li>Web Design &amp; Dev</li>
+        <li>E-commerce</li>
+        <li>Microsites</li>
+        <li>UI / UX</li>
+      </ul>
+    </article>
+    <article class="pillar" data-reveal>
+      <div class="pillar-num">02</div>
+      <h3>Creative</h3>
+      <p>Ad films, social creatives, branding, product photography, packaging, post-production — soup to nuts.</p>
+      <ul>
+        <li>Ad Films &amp; Corporate Films</li>
+        <li>Social Media Creatives</li>
+        <li>Product &amp; Packaging</li>
+        <li>Photography</li>
+      </ul>
+    </article>
+    <article class="pillar" data-reveal>
+      <div class="pillar-num">03</div>
+      <h3>Impact</h3>
+      <p>Performance campaigns, lead generation, ATL &amp; BTL, corporate events, on-ground activations that move people.</p>
+      <ul>
+        <li>Ad Campaigns (ATL/BTL)</li>
+        <li>Lead Generation</li>
+        <li>Social Media Management</li>
+        <li>Corporate Events</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============== HORIZONTAL WORK ============== -->
+<section class="work" id="work">
+  <div class="work-head">
+    <span class="eyebrow" data-reveal>[ 03 — Selected Work ]</span>
+    <h2 class="big-text" data-split>Some goddamn good work.</h2>
+    <p class="work-sub" data-reveal>A glimpse — drag, scroll or swipe.</p>
+  </div>
+
+  <div class="work-track-wrap">
+    <div class="work-track" id="workTrack">
+
+      <article class="card" style="--c1:#0f766e;--c2:#134e4a;">
+        <div class="card-tag">Ad Films</div>
+        <div class="card-art">
+          <div class="card-mock mock-prime">
+            <span>prime video</span>
+            <div class="reel"></div>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Amazon Prime Video</h4>
+          <p>Ad film — production &amp; post.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#dc2626;--c2:#7f1d1d;">
+        <div class="card-tag">Ad Films</div>
+        <div class="card-art">
+          <div class="card-mock mock-homecredit">
+            <div class="hc-circle">HOME<br/>CREDIT</div>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Home Credit</h4>
+          <p>TV commercial &amp; digital cutdowns.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#1d4ed8;--c2:#1e3a8a;">
+        <div class="card-tag">Ad Films</div>
+        <div class="card-art">
+          <div class="card-mock mock-bajaj">
+            <span class="bajaj-tag">LIFE GOALS. DONE.</span>
+            <span class="bajaj-title">The Unmissable<br/><b>MEETING</b></span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Bajaj Allianz</h4>
+          <p>Branded film — "The Unmissable Meeting".</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#1f2937;--c2:#0b0f19;">
+        <div class="card-tag">Luxury Launch</div>
+        <div class="card-art">
+          <div class="card-mock mock-akinna">
+            <span class="akinna-logo">AKINNA</span>
+            <span class="akinna-sub">MILANO</span>
+            <div class="bag"></div>
+            <span class="akinna-off">40% OFF</span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Akinna Milano</h4>
+          <p>International luxury handbag launch — India.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#ec4899;--c2:#9d174d;">
+        <div class="card-tag">Social · Tour &amp; Travel</div>
+        <div class="card-art">
+          <div class="card-mock mock-uni">
+            <span class="uni-logo">UNI Holidays</span>
+            <span class="uni-head">EXPERIENCE<br/>EXPLORE<br/>EXHILARATE</span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>UNI Holidays</h4>
+          <p>Pop-art social system &amp; ad creatives.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#16a34a;--c2:#14532d;">
+        <div class="card-tag">Healthcare</div>
+        <div class="card-art">
+          <div class="card-mock mock-gccpl">
+            <span class="gccpl-logo">GCCPL</span>
+            <span class="gccpl-vax">VAX<i>!</i>MUNE</span>
+            <span class="gccpl-tag">#NationAgainstPneumonia</span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>GCCPL · Vaximune</h4>
+          <p>Pneumonia vaccine launch — social system.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#b45309;--c2:#451a03;">
+        <div class="card-tag">Product Branding</div>
+        <div class="card-art">
+          <div class="card-mock mock-super">
+            <span class="ss-logo">SUPER SCOOPS</span>
+            <div class="tub"></div>
+            <div class="tub tub2"></div>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Super Scoops</h4>
+          <p>Health &amp; supplement brand identity.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#f97316;--c2:#7c2d12;">
+        <div class="card-tag">Jewelry · Branding</div>
+        <div class="card-art">
+          <div class="card-mock mock-aura">
+            <span class="aura-logo">Aura</span>
+            <span class="aura-sub">STUDIO</span>
+            <div class="aura-box"></div>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Aura Studio</h4>
+          <p>Packaging &amp; identity for a jewelry brand.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#eab308;--c2:#713f12;">
+        <div class="card-tag">E-commerce</div>
+        <div class="card-art">
+          <div class="card-mock mock-verage">
+            <span class="ver-logo">VERAGE</span>
+            <div class="suitcase"></div>
+            <span class="ver-tag">Time to TRAVEL</span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Verage</h4>
+          <p>Travel-bag e-commerce listings &amp; assets.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#65a30d;--c2:#1a2e05;">
+        <div class="card-tag">BTL · Activation</div>
+        <div class="card-art">
+          <div class="card-mock mock-dew">
+            <span class="dew-title">DEW<br/>ARENA</span>
+            <span class="dew-sub">RISK UTHA · NAAM BANA</span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Mountain Dew</h4>
+          <p>College &amp; mall activations across India.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#fbbf24;--c2:#78350f;">
+        <div class="card-tag">BTL · Event</div>
+        <div class="card-art">
+          <div class="card-mock mock-mcd">
+            <span class="mcd-arches">M</span>
+            <span class="mcd-tag">GEMS FEST</span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>McDonald's</h4>
+          <p>Gems Fest — internal event &amp; activations.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#0ea5e9;--c2:#0c4a6e;">
+        <div class="card-tag">Campus · Activation</div>
+        <div class="card-art">
+          <div class="card-mock mock-stanza">
+            <span class="stz-logo">stanza<i>living</i></span>
+            <div class="tent"></div>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Stanza Living</h4>
+          <p>North &amp; South Campus camps — Delhi.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#a16207;--c2:#1c1917;">
+        <div class="card-tag">Hospitality · Film</div>
+        <div class="card-art">
+          <div class="card-mock mock-leela">
+            <span class="leela-l">L</span>
+            <span class="leela-name">LEELA PALACE</span>
+            <span class="leela-sub">JAIPUR</span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Leela Palace · Jaipur</h4>
+          <p>Property film &amp; brand storytelling.</p>
+        </div>
+      </article>
+
+      <article class="card" style="--c1:#831843;--c2:#1c0a14;">
+        <div class="card-tag">Photography</div>
+        <div class="card-art">
+          <div class="card-mock mock-photo">
+            <div class="bottle"></div>
+            <div class="chocolate"></div>
+            <span class="ph-tag">Creative Shoot</span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h4>Crowne Plaza · Okhla</h4>
+          <p>Still life &amp; lifestyle photography.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <div class="drag-hint">
+    <span>← drag · scroll · swipe →</span>
+  </div>
+</section>
+
+<!-- ============== CLIENTS ============== -->
+<section class="clients" id="clients">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>[ 04 — Trusted by ]</span>
+    <h2 class="big-text" data-split>Brands we've made unignorable.</h2>
+  </div>
+
+  <div class="logo-marquee">
+    <div class="lm-track">
+      <span>Amazon Prime Video</span><i>✦</i>
+      <span>Cipla</span><i>✦</i>
+      <span>Future Generali</span><i>✦</i>
+      <span>Iodex</span><i>✦</i>
+      <span>India Gate</span><i>✦</i>
+      <span>Home Credit</span><i>✦</i>
+      <span>Godrej</span><i>✦</i>
+      <span>McDonald's</span><i>✦</i>
+      <span>Meesho</span><i>✦</i>
+      <span>PepsiCo</span><i>✦</i>
+      <span>Mountain Dew</span><i>✦</i>
+      <span>Mahindra Logistics</span><i>✦</i>
+      <span>Leela Palace</span><i>✦</i>
+      <span>Aashirvaad</span><i>✦</i>
+      <span>Grace Fine Jewells</span><i>✦</i>
+      <!-- duplicate for loop -->
+      <span>Amazon Prime Video</span><i>✦</i>
+      <span>Cipla</span><i>✦</i>
+      <span>Future Generali</span><i>✦</i>
+      <span>Iodex</span><i>✦</i>
+      <span>India Gate</span><i>✦</i>
+      <span>Home Credit</span><i>✦</i>
+      <span>Godrej</span><i>✦</i>
+      <span>McDonald's</span><i>✦</i>
+      <span>Meesho</span><i>✦</i>
+      <span>PepsiCo</span><i>✦</i>
+      <span>Mountain Dew</span><i>✦</i>
+      <span>Mahindra Logistics</span><i>✦</i>
+      <span>Leela Palace</span><i>✦</i>
+      <span>Aashirvaad</span><i>✦</i>
+      <span>Grace Fine Jewells</span><i>✦</i>
+    </div>
+  </div>
+
+  <div class="logo-marquee reverse">
+    <div class="lm-track">
+      <span>Unilever</span><i>✦</i>
+      <span>Bajaj Allianz</span><i>✦</i>
+      <span>Stanza Living</span><i>✦</i>
+      <span>Akinna Milano</span><i>✦</i>
+      <span>UNI Holidays</span><i>✦</i>
+      <span>Global Eduversity</span><i>✦</i>
+      <span>Gold Cash</span><i>✦</i>
+      <span>Super Scoops</span><i>✦</i>
+      <span>Muggu</span><i>✦</i>
+      <span>Lioness</span><i>✦</i>
+      <span>Le Seasons</span><i>✦</i>
+      <span>Polkiiva</span><i>✦</i>
+      <span>Woodman India</span><i>✦</i>
+      <span>Verage</span><i>✦</i>
+      <span>GCCPL · Vaximune</span><i>✦</i>
+      <!-- duplicate -->
+      <span>Unilever</span><i>✦</i>
+      <span>Bajaj Allianz</span><i>✦</i>
+      <span>Stanza Living</span><i>✦</i>
+      <span>Akinna Milano</span><i>✦</i>
+      <span>UNI Holidays</span><i>✦</i>
+      <span>Global Eduversity</span><i>✦</i>
+      <span>Gold Cash</span><i>✦</i>
+      <span>Super Scoops</span><i>✦</i>
+      <span>Muggu</span><i>✦</i>
+      <span>Lioness</span><i>✦</i>
+      <span>Le Seasons</span><i>✦</i>
+      <span>Polkiiva</span><i>✦</i>
+      <span>Woodman India</span><i>✦</i>
+      <span>Verage</span><i>✦</i>
+      <span>GCCPL · Vaximune</span><i>✦</i>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PROCESS ============== -->
+<section class="process">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>[ 05 — How it works ]</span>
+    <h2 class="big-text" data-split>From blank page to "holy sh*t."</h2>
+  </div>
+  <div class="steps">
+    <div class="step" data-reveal><b>01</b><h4>Discover</h4><p>We listen, audit, dissect your brand &amp; market.</p></div>
+    <div class="step" data-reveal><b>02</b><h4>Strategize</h4><p>Positioning, channels, narrative, KPIs.</p></div>
+    <div class="step" data-reveal><b>03</b><h4>Create</h4><p>Concept, design, write, film, develop.</p></div>
+    <div class="step" data-reveal><b>04</b><h4>Launch</h4><p>Ship, amplify, activate — online &amp; on-ground.</p></div>
+    <div class="step" data-reveal><b>05</b><h4>Iterate</h4><p>Measure, learn, double down on what works.</p></div>
+  </div>
+</section>
+
+<!-- ============== CTA / CONTACT ============== -->
+<section class="cta" id="contact">
+  <div class="cta-inner">
+    <span class="eyebrow" data-reveal>[ 06 — Say hello ]</span>
+    <h2 class="cta-title" data-reveal>
+      Got a goddamn good idea?<br><span class="gradient">Let's build it.</span>
+    </h2>
+    <p data-reveal>Ad films, websites, campaigns, launches, activations — if it can move a brand forward, we're in.</p>
+    <div class="cta-actions">
+      <a href="mailto:hello@goddamn.agency" class="btn-magnet big" data-hover>
+        <span>hello@goddamn.agency</span>
+        <i>→</i>
+      </a>
+    </div>
+
+    <div class="contact-grid">
+      <div><small>Studio</small><p>Delhi NCR, India</p></div>
+      <div><small>Hours</small><p>Mon–Fri · 10:00 – 19:00 IST</p></div>
+      <div><small>Social</small><p><a href="#" data-hover>Instagram</a> · <a href="#" data-hover>LinkedIn</a> · <a href="#" data-hover>Behance</a></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="foot">
+  <div class="foot-massive">
+    <span data-foot>GODDAMN</span>
+    <span data-foot>AGENCY</span>
+  </div>
+  <div class="foot-meta">
+    <span>© 2026 Goddamn Agency. All rights reserved.</span>
+    <span>Software · Creative · Impact</span>
+    <span>Made with too much chai.</span>
+  </div>
+</footer>
+
+<!-- ============== SCRIPTS ============== -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
